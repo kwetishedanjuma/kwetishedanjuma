@@ -1,9 +1,6 @@
 # Kwetishe Danjuma
 
-I'm a data analyst based in Sheffield. I studied computer science and taught it
-at university for eight years, then did a PhD in Earth Sciences where I analysed
-large environmental datasets in Python and GIS. Now I'm focused on business
-intelligence work in SQL and Power BI.
+I'm a data analyst based in Sheffield. I studied computer science and taught it at university for eight years. Then I did a PhD in Earth Sciences, analysing large environmental datasets in Python and GIS. Now I'm focused on business intelligence work in SQL and Power BI.
 
 ## What's here
 
